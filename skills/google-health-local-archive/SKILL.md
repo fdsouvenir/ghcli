@@ -3,7 +3,7 @@ name: google-health-local-archive
 description: Read a local ghcli archive of Google Health API data for Fitbit/Google health accounts. Uses read-only local JSON queries and never calls Google Health directly.
 version: 1.0.5
 homepage: https://github.com/fdsouvenir/ghcli
-metadata: { "openclaw": { "requires": { "bins": ["ghcli"] }, "primaryEnv": "GHCLI_GOOGLE_CREDENTIALS_JSON", "install": [{ "id": "go-install", "kind": "go", "module": "github.com/fdsouvenir/ghcli@v1.0.5", "bins": ["ghcli"], "label": "Install ghcli with Go" }] } }
+metadata: { "openclaw": { "requires": { "bins": ["ghcli"] }, "primaryEnv": "GHCLI_GOOGLE_CREDENTIALS_JSON", "install": [{ "id": "go-install", "kind": "go", "module": "github.com/fdsouvenir/ghcli@v1.0.6", "bins": ["ghcli"], "label": "Install ghcli with Go" }] } }
 ---
 
 # Google Health (Fitbit) Local Archive
