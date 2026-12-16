@@ -8,7 +8,7 @@ tokens in private local state, and answers queries from local data by default.
 
 ## Status
 
-Current release: `v1.0.5`
+Current release: `v1.0.6`
 
 This is the first stable public release. Google Health API availability still
 depends on the account, granted scopes, connected devices, and Google-side API
@@ -32,17 +32,17 @@ behavior.
 Install a tagged release:
 
 ```sh
-go install github.com/fdsouvenir/ghcli@v1.0.5
+go install github.com/fdsouvenir/ghcli@v1.0.6
 ```
 
 Or download a prebuilt archive from the
-[GitHub release](https://github.com/fdsouvenir/ghcli/releases): each release
+[GitHub release](https://github.com/fdsouvenir/ghcli/releases): starting with v1.0.6, each release
 has `ghcli_<version>_<os>_<arch>.tar.gz` for Linux and macOS (`amd64`,
 `arm64`) and a `checksums.txt` with their SHA-256 sums:
 
 ```sh
 sha256sum --check --ignore-missing checksums.txt
-tar -xzf ghcli_<version>_linux_amd64.tar.gz ghcli
+tar -xzf ghcli_1.0.6_linux_amd64.tar.gz ghcli
 ./ghcli version
 ```
 
@@ -211,7 +211,7 @@ Run live tests only after `ghcli auth login` has stored a usable local token.
 ## Release Notes
 
 Release notes are tracked in [CHANGELOG.md](CHANGELOG.md). The public notes for
-`v1.0.5` are in [docs/release-notes/v1.0.5.md](docs/release-notes/v1.0.5.md).
+`v1.0.6` are in [docs/release-notes/v1.0.6.md](docs/release-notes/v1.0.6.md).
 
 ## License
 

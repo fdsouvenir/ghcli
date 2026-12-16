@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.6 - 2026-12-16
+
+- Publish Linux and macOS archives for amd64 and arm64 with SHA-256 checksums.
+- Align the source build and bundled skill with v1.0.6.
+
 ## v1.0.5 - 2026-05-19
 
 ### Changed
